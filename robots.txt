@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://eduhakimov.github.io/veb-ilovalar/sitemap.xml
