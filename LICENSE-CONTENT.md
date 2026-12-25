@@ -1,25 +1,23 @@
-# Mazmun litsenziyasi / Content license
+# Foydalanish shartlari / Terms of use
 
-**Veb ilovalarni dasturlash** – © 2026 Hakimov Bahtiyorjon Muzaffar o'g'li (Bahtiyorjon Hakimov)
+**Veb ilovalarni dasturlash** – © 2026 Hakimov Bahtiyorjon Muzaffar o'g'li (Bahtiyorjon Hakimov). Barcha huquqlar himoyalangan. To'liq matn: [LICENSE](LICENSE), sodda bayoni: https://eduhakimov.github.io/huquq/
 
 ## O'zbekcha
 
-Ushbu repozitoriyda ikki xil litsenziya amal qiladi:
+- Darslardan shaxsiy o'qish va notijorat ta'limda bepul foydalanish mumkin, muallif va manba ko'rsatiladi.
+- Tijoriy maqsadda foydalanish, sotish, pullik kursga qo'shish va ulardan daromad olish taqiqlanadi.
+- O'zgartirish, tarjima qilish yoki ko'chirib joylash uchun muallifning yozma ruxsati kerak.
 
-- **Dastur kodi** (HTML, CSS, JavaScript, Python va boshqa kod fayllari) – GNU General Public License, 3-versiya yoki undan keyingi versiyalar (GPL-3.0-or-later). To'liq matn: [LICENSE](LICENSE).
-- **O'quv mazmuni** (dars matnlari, topshiriqlar, testlar, muallif chizgan rasm va sxemalar) – Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+**Istisno.** Boshqa mualliflarga tegishli materiallar (logotiplar, uchinchi tomon rasmlari, 3D modellari, shriftlari, kutubxonalari, iqtiboslar) o'z egalarining shartlarida qoladi.
 
-CC BY 4.0 bo'yicha materiallarni istalgan maqsadda, shu jumladan tijorat maqsadida, nusxa ko'chirish, tarqatish va o'zgartirish mumkin. Yagona shart – muallifni ko'rsatish:
-
-> “Veb ilovalarni dasturlash”, Hakimov B.M., 2026, CC BY 4.0. Manba: https://github.com/eduhakimov/veb-ilovalar
-
-**Istisno.** Boshqa mualliflarga tegishli materiallar (dastur va kompaniya logotiplari, uchinchi tomon rasmlari, 3D modellari, shriftlari, kutubxonalari, iqtiboslar va boshqalar) ushbu litsenziyalarga kirmaydi va o'z egalarining shartlarida qoladi.
+**Avvalgi nusxalar.** 2026-yil 25-dekabrgacha GPL-3.0 (kod) yoki CC BY 4.0 (mazmun) bilan olingan nusxalar o'sha shartlarda qoladi.
 
 ## English
 
-This repository is dual-licensed:
+- Free for personal study and non-commercial education, with credit to the author and source.
+- Commercial use, sale, inclusion in paid courses or earning income from the materials is prohibited.
+- Modification, translation or republication requires the author's written permission.
 
-- **Source code** – GNU General Public License v3.0 or later (GPL-3.0-or-later). See [LICENSE](LICENSE).
-- **Educational content** (lesson texts, exercises, tests, author-made images and diagrams) – Creative Commons Attribution 4.0 International (CC BY 4.0).
+Third-party materials remain under their owners' terms.
 
-Third-party materials (product logos, third-party images, 3D models, fonts, libraries, quotations, etc.) are not covered by these licenses and remain under their owners' terms.
+Copies obtained before 25 December 2026 under GPL-3.0 (code) or CC BY 4.0 (content) keep those terms.

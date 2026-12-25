@@ -1,7 +1,7 @@
 /*!
  * "Veb ilovalarni dasturlash" kursi — (c) Hakimov Bahtiyorjon Muzaffar o'g'li, 2026.
- * Kod: GPL-3.0-or-later; o'quv mazmuni: CC BY 4.0. Muallifni ko'rsating: Hakimov B.M.
- * Qayta ishlatganda muallifni ko'rsating (kod: GPL-3.0, mazmun: CC BY 4.0).
+ * Barcha huquqlar himoyalangan. Shartlar: https://eduhakimov.github.io/huquq/
+ * Tijoriy foydalanish taqiqlanadi, muallifni ko'rsating: Hakimov B.M.
  */
 (function () {
   "use strict";
@@ -48,7 +48,7 @@
 
   // ===== 2. Ruxsat etilgan manzillar (boshqa joyga ko'chirilsa ogohlantirish chiqadi) =====
   var host = location.hostname;
-  var ruxsat = true; // ochiq litsenziya: nusxalar (fork) ham ishlaydi
+  var ruxsat = true; // manzil tekshirilmaydi
 
   // Saytni boshqa sayt ichiga (iframe) joylashni taqiqlash
   try { if (window.top !== window.self) { window.top.location = window.self.location.href; } } catch (e) { }
@@ -88,7 +88,7 @@
   }
   qoshUslub();
 
-  // ===== 4. (olib tashlangan) Ochiq litsenziya: nusxalash, o'ng tugma va chop etish cheklanmaydi =====
+  // ===== 4. (olib tashlangan) Himoya umumiy himoya.js da =====
 
   // ===== 5. Dars raqamini aniqlash =====
   var yol = decodeURIComponent(location.pathname);
